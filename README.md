@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3BFF,100:0B1020&height=200&section=header&text=Ge%20Zhang&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=LLM%20inference%20systems%20%C2%B7%20KV%20cache%20%26%20serving%20%C2%B7%20speculative%20decoding&descSize=16&descAlignY=58" width="100%" alt="Ge Zhang · 张革" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3BFF,100:0B1020&height=200&section=header&text=Ge%20Zhang&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=LLM%20inference%20systems%20%C2%B7%20KV%20cache%20offloading%20%C2%B7%20speculative%20decoding&descSize=16&descAlignY=58" width="100%" alt="Ge Zhang · 张革" />
 
 <a href="https://github.com/Gwatermelon"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&height=44&lines=LLM+inference+systems+%26+serving;KV+cache+offload+%C2%B7+PD+disaggregation+%C2%B7+speculative+decoding;vLLM+contributor+%C2%B7+AI+fundamentals+%26+compute+hardware;Technical+notes+at+zhangge.dev" alt="Typing animation" /></a>
 
